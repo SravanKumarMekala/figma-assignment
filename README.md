@@ -17,3 +17,11 @@ A high-fidelity, responsive implementation of the design assignment using React 
    ```bash
    git clone <your-repository-url>
    cd figma-assignment
+
+2. **Install necessary dependencies:**
+   ```bash
+   npm install
+
+2. **Start the local development server:**
+   ```bash
+   npm run dev
