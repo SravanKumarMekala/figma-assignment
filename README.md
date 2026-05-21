@@ -15,7 +15,7 @@ A high-fidelity, responsive implementation of the design assignment using React 
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repository-url>
+   git clone [<your-repository-url>](https://github.com/SravanKumarMekala/figma-assignment.git)
    cd figma-assignment
 
 2. **Install necessary dependencies:**
